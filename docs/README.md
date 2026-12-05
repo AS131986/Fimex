@@ -4,6 +4,7 @@ Structured QA documentation for Fimex, separated by product area.
 
 ## Areas
 - `admin/` — admin panel
+- [Fimex Admin → Боковое меню](Fimex%20Admin/Side%20Menu/README.md) — страницы «Закупки» и «Продажа»
 - `mobile-buyer/` — buyer mobile application
 - `supplier-lk/` — supplier personal account
 - `shared/` — cross-system artifacts shared across areas
